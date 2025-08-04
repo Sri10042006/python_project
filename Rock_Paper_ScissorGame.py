@@ -1,4 +1,4 @@
-import randompa
+import random
 
    
 while True:
